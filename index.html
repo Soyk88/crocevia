@@ -29,8 +29,8 @@
   :root { --stage: #E2DDFA; --frame: #17133D; }
   @media (prefers-color-scheme: dark) { :root { --stage: #07051A; --frame: #2E2A5E; } }
   @media (min-width: 640px) {
-    html { background: var(--stage); }
-    body { width: 400px; height: min(860px, calc(100vh - 56px)) !important; margin: 28px auto 0 !important; border-radius: 40px; overflow: hidden; transform: translateZ(0); box-shadow: 0 0 0 10px var(--frame), 0 40px 90px rgba(23, 19, 61, 0.35); }
+    html { background: var(--stage); overflow: auto; }
+    body { width: 400px; height: clamp(740px, calc(100vh - 56px), 860px) !important; margin: 28px auto !important; border-radius: 40px; overflow: hidden; transform: translateZ(0); box-shadow: 0 0 0 10px var(--frame), 0 40px 90px rgba(23, 19, 61, 0.35); }
   }
 </style>
 <script>
@@ -57,6 +57,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/crocevia/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/crocevia/_expo/static/js/web/__common-c18156d53ebabef2cee7fd5558191bb0.js" defer></script><script src="/crocevia/_expo/static/js/web/entry-fd3711fb5814180e186e3699349ccd4d.js" defer></script>
+  <script src="/crocevia/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/crocevia/_expo/static/js/web/__common-1d00487a9bb902aef8f8e8644a16450b.js" defer></script><script src="/crocevia/_expo/static/js/web/entry-18729997a33be1280b441c331b09a5e9.js" defer></script>
 </body>
 </html>
